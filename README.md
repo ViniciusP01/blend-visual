@@ -1,33 +1,22 @@
-# Blend Visual: site da agência
+# Blend Visual
 
-Site institucional da **Blend Visual**, uma agência de edição de vídeo que atende criadores de conteúdo, marcas e corretores de imóveis.
+Site da Blend Visual, uma agência de edição de vídeo que atende criadores de conteúdo, marcas e corretores de imóveis.
 
-**No ar:** [blendvisual.com.br](https://blendvisual.com.br/)
+Site no ar: [blendvisual.com.br](https://blendvisual.com.br/)
 
 ![Página inicial do site da Blend Visual](imagens/hero.jpg)
 
-> O código é do cliente e fica privado. Este repositório mostra o projeto: o objetivo, as decisões e o que eu desenvolvi.
+O código pertence ao cliente e não é público. Este repositório descreve o projeto e a minha parte nele.
 
----
+## O que o cliente pediu
 
-## O problema
+Um site que mostrasse os vídeos da agência logo de cara, carregasse rápido e levasse o visitante ao contato. Parte do público é de fora do Brasil, então o site precisava de versão em inglês e em português.
 
-A agência precisava de um site que vendesse o próprio trabalho. Quem edita vídeo é avaliado pelo vídeo, então o portfólio tinha que aparecer logo de cara, carregar rápido e levar o visitante direto para o contato.
+## Como ficou
 
-O público também é internacional, por isso o site precisava estar em inglês e em português.
+É uma página única. O topo tem vídeos em destaque e o botão para começar um projeto. Logo abaixo vêm um showreel de 20 segundos e o portfólio, em que cada vídeo abre num modal com som.
 
-## A solução
-
-Uma página única, feita para o visitante ver o trabalho primeiro e falar com a agência depois:
-
-- **Topo com vídeo de fundo** e chamada para começar um projeto
-- **Showreel de 20 segundos** com o estilo de edição da agência
-- **Portfólio em vídeo:** cada trabalho abre num modal com som
-- **Serviços por categoria** (Reels, Imóveis, YouTube, Motion Design), cada uma levando aos vídeos daquela categoria
-- **Processo em 4 etapas:** briefing, envio do material, edição, revisão e entrega
-- **Prova social** com os clientes atendidos
-- **Contato direto** por WhatsApp e e-mail, com botão de copiar o endereço
-- **Dois idiomas** (EN/PT), com troca no topo da página
+Os serviços estão divididos em Reels, Imóveis, YouTube e Motion Design, e cada categoria leva aos vídeos dela. Depois aparecem o processo de trabalho em 4 etapas, os clientes atendidos e o contato por WhatsApp e e-mail, com um botão que copia o endereço. O idioma troca no topo da página.
 
 ## Telas
 
@@ -42,7 +31,7 @@ Uma página única, feita para o visitante ver o trabalho primeiro e falar com a
 ```mermaid
 flowchart LR
     V[Visitante] --> S[Página única<br/>blendvisual.com.br]
-    S --> H[Topo + vídeo de fundo]
+    S --> H[Topo + vídeos]
     S --> R[Showreel]
     S --> P[Portfólio em vídeo<br/>modal com som]
     S --> SV[Serviços por categoria]
@@ -55,15 +44,15 @@ flowchart LR
 
 ## Decisões técnicas
 
-- **Vídeos leves:** cada vídeo tem uma imagem de capa (poster), então a página aparece antes de o vídeo terminar de carregar.
-- **Página única com âncoras:** o menu leva direto a cada seção, sem recarregar a página.
-- **Modal de vídeo:** o visitante assiste sem sair da página e volta para onde estava.
+- Cada vídeo tem uma imagem de capa, então a página aparece antes de o vídeo carregar.
+- O menu usa âncoras e leva direto a cada seção, sem recarregar a página.
+- O vídeo abre num modal, e quem fecha o modal volta para o mesmo ponto da página.
 
 ## Stack
 
-HTML · CSS · JavaScript
+HTML, CSS e JavaScript.
 
-## O que eu fiz
+## Minha parte
 
 - Estrutura, layout e responsividade
 - Portfólio em vídeo com modal

@@ -4,6 +4,8 @@ Site institucional da **Blend Visual**, uma agência de edição de vídeo que a
 
 **No ar:** [blendvisual.com.br](https://blendvisual.com.br/)
 
+![Página inicial do site da Blend Visual](imagens/hero.jpg)
+
 > O código é do cliente e fica privado. Este repositório mostra o projeto: o objetivo, as decisões e o que eu desenvolvi.
 
 ---
@@ -26,6 +28,14 @@ Uma página única, feita para o visitante ver o trabalho primeiro e falar com a
 - **Prova social** com os clientes atendidos
 - **Contato direto** por WhatsApp e e-mail, com botão de copiar o endereço
 - **Dois idiomas** (EN/PT), com troca no topo da página
+
+## Telas
+
+![Portfólio em vídeo](imagens/work.jpg)
+
+| Showreel | Serviços |
+|---|---|
+| ![Showreel de 20 segundos](imagens/showreel.jpg) | ![Serviços por categoria](imagens/services.jpg) |
 
 ## Arquitetura
 
